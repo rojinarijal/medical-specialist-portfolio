@@ -80,7 +80,7 @@ const Services = () => {
       <div className="section-container relative z-10">
         <SectionHeader
           subtitle="What We Offer"
-          title="Treatments & Services"
+          title={<>Treatments <span className="italic font-serif font-light">&amp;</span> Services</>}
           description="Providing comprehensive, state-of-the-art neurosurgical care tailored to your specific needs."
         />
 

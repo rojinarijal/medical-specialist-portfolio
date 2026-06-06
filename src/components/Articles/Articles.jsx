@@ -93,7 +93,7 @@ const Articles = () => {
 
         <SectionHeader
           subtitle="Insights"
-          title="Medical Articles & Insights"
+          title={<>Medical Articles <span className="italic font-serif font-light">&amp;</span> Insights</>}
           description="Stay informed with expert articles on brain health, prevention, and the latest in neuroscience."
         />
 
