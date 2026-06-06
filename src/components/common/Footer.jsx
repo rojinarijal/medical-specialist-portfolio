@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { FiMail, FiPhone, FiMapPin, FiLinkedin, FiTwitter, FiFacebook } from 'react-icons/fi';
 
 const Footer = () => {

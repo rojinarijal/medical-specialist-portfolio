@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiSearch, FiCalendar, FiArrowRight, FiX, FiClock, FiShare2, FiTwitter, FiFacebook, FiLinkedin } from 'react-icons/fi';
+import { FiSearch, FiCalendar, FiArrowRight, FiX, FiClock, FiTwitter, FiFacebook, FiLinkedin } from 'react-icons/fi';
 import SectionHeader from '../common/SectionHeader';
 
 const articlesData = [
@@ -176,7 +176,7 @@ const Articles = () => {
         {/* Articles Grid */}
         <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <AnimatePresence>
-            {filteredArticles.filter(a => !(a.featured && activeCategory === 'All' && searchTerm === '')).map((article, idx) => (
+            {filteredArticles.filter(a => !(a.featured && activeCategory === 'All' && searchTerm === '')).map((article) => (
               <motion.div
                 key={article.id}
                 layout
@@ -306,7 +306,7 @@ const Articles = () => {
                   <div className="flex items-center justify-between pb-6 border-b border-gray-100 dark:border-gray-800 mb-6">
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded-full bg-gray-200 overflow-hidden">
-                         <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&q=80&w=100&h=100" alt="Author" className="w-full h-full object-cover" />
+                         <img loading="lazy" src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&q=80&w=100&h=100" alt="Author" className="w-full h-full object-cover" />
                       </div>
                       <div>
                         <p className="text-sm font-bold text-gray-900 dark:text-white">Dr. Anisha Koirala</p>

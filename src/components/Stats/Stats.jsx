@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { FiClock, FiUsers, FiActivity, FiTrendingUp } from 'react-icons/fi';
 
@@ -14,7 +14,7 @@ const Counter = ({ from = 0, to, duration = 2, suffix = '' }) => {
       if (!startTimestamp) startTimestamp = timestamp;
       const elapsed = timestamp - startTimestamp;
       const progress = Math.min(elapsed / (duration * 1000), 1);
-      // Ease-out-expo
+
       const eased = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
       setCount(Math.floor(eased * (to - from) + from));
       if (progress < 1) window.requestAnimationFrame(step);

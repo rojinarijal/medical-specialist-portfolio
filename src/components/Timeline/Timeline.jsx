@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { FiBriefcase, FiBook, FiAward, FiChevronDown } from 'react-icons/fi';
@@ -75,7 +75,7 @@ const getGradient = (type) => {
   }
 };
 
-const TimelineItem = ({ item, index }) => {
+const TimelineItem = ({ item, idx }) => {
   const [isExpanded, setIsExpanded] = useState(false);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
@@ -180,8 +180,8 @@ const Timeline = () => {
           {/* Timeline Line - Mobile */}
           <div className="md:hidden absolute left-5 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary via-accent to-amber-400 rounded-full" />
 
-          {timelineData.map((item, index) => (
-            <TimelineItem key={item.id} item={item} index={index} />
+          {timelineData.map((item, idx) => (
+            <TimelineItem key={item.id} item={item} idx={idx} />
           ))}
         </div>
       </div>

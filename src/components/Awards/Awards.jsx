@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
 import { FiAward, FiX, FiStar, FiChevronRight, FiChevronLeft } from 'react-icons/fi';
 import { FaGraduationCap, FaMedal, FaTrophy, FaCertificate } from 'react-icons/fa';
