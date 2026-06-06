@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FiPlus, FiMinus, FiSearch, FiMessageCircle, FiInfo, FiActivity, FiShield, FiHeart } from 'react-icons/fi';
 import SectionHeader from '../common/SectionHeader';

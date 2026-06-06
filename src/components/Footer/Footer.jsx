@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { FiArrowRight, FiCheck, FiMail, FiMapPin, FiPhone, FiHeart } from 'react-icons/fi';
+import { useState } from 'react';
+import { FiArrowRight, FiCheck, FiPhone, FiHeart } from 'react-icons/fi';
 import { useTheme } from '../../context/ThemeContext';
 import { Link } from 'react-router-dom';
 

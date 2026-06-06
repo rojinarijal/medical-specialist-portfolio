@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiMapPin, FiPhone, FiMail, FiClock, FiAlertCircle, FiSend, FiTwitter, FiFacebook, FiLinkedin, FiInstagram } from 'react-icons/fi';
+import { FiMapPin, FiPhone, FiClock, FiAlertCircle, FiSend, FiTwitter, FiFacebook, FiLinkedin, FiInstagram } from 'react-icons/fi';
 import SectionHeader from '../common/SectionHeader';
 
 const Contact = () => {
@@ -14,7 +14,7 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    // Simulate API call
+
     setTimeout(() => {
       setIsSubmitting(false);
       setSent(true);

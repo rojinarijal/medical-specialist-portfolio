@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiSearch, FiCalendar, FiArrowRight, FiX, FiClock, FiShare2, FiTwitter, FiFacebook, FiLinkedin } from 'react-icons/fi';
+import { FiSearch, FiCalendar, FiArrowRight, FiX, FiClock, FiTwitter, FiFacebook, FiLinkedin } from 'react-icons/fi';
 import SectionHeader from '../common/SectionHeader';
 
 const articlesData = [
@@ -176,7 +176,7 @@ const Articles = () => {
         {/* Articles Grid */}
         <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <AnimatePresence>
-            {filteredArticles.filter(a => !(a.featured && activeCategory === 'All' && searchTerm === '')).map((article, idx) => (
+            {filteredArticles.filter(a => !(a.featured && activeCategory === 'All' && searchTerm === '')).map((article) => (
               <motion.div
                 key={article.id}
                 layout

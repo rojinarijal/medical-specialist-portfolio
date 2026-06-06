@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaBrain, FaBone, FaMicroscope, FaChild, FaStethoscope, FaClipboardList } from 'react-icons/fa';
 import { FiX } from 'react-icons/fi';

@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FiMapPin, FiClock, FiCheck, FiCalendar, FiUser, FiChevronRight, FiChevronLeft, FiArrowRight } from 'react-icons/fi';
-import SectionHeader from '../common/SectionHeader';
+
 
 const departments = [
   'Brain Surgery Consultation',
@@ -17,7 +17,7 @@ const timeSlots = [
   '02:00 PM', '03:00 PM', '04:00 PM', '05:00 PM'
 ];
 
-// Helper to get days in month and first day of month
+
 const getDaysInMonth = (year, month) => new Date(year, month + 1, 0).getDate();
 const getFirstDayOfMonth = (year, month) => new Date(year, month, 1).getDay();
 const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -32,8 +32,8 @@ const Appointment = () => {
     time: ''
   });
 
-  // Calendar state
-  const [currentDate, setCurrentDate] = useState(new Date());
+
+  const [currentDate] = useState(new Date());
   const [currentMonth, setCurrentMonth] = useState(currentDate.getMonth());
   const [currentYear, setCurrentYear] = useState(currentDate.getFullYear());
 
@@ -60,7 +60,7 @@ const Appointment = () => {
 
   const handleDateSelect = (day) => {
     const selectedDate = new Date(currentYear, currentMonth, day);
-    // Don't allow past dates
+
     if (selectedDate < new Date().setHours(0,0,0,0)) return;
     setFormData({ ...formData, date: selectedDate });
   };
@@ -70,7 +70,7 @@ const Appointment = () => {
   };
 
   const handleNextStep = () => {
-    // Basic validation per step
+
     if (step === 1 && (!formData.name || !formData.email || !formData.phone)) return;
     if (step === 2 && !formData.department) return;
     if (step === 3 && (!formData.date || !formData.time)) return;
