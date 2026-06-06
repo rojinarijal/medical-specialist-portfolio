@@ -12,7 +12,7 @@ const teamData = [
     specialty: 'Brain & Spine Surgery',
     qualifications: 'MBBS, MS (Neurosurgery), Fellowship (AIIMS)',
     bio: 'With over 14 years of experience in neurosurgery, Dr. Koirala leads the team at Himalayan Neuro Care Center. She specializes in complex brain and spine surgeries and has performed over 1,200 successful procedures.',
-    image: 'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&q=80&w=600&h=750',
+    image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=600&h=750',
   },
   {
     id: 2,
@@ -44,7 +44,7 @@ const teamData = [
     role: 'Pediatric Neurosurgeon',
     specialty: 'Child Brain & Spine Disorders',
     qualifications: 'MBBS, MCh (Pediatric Neurosurgery)',
-    image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=600&h=750',
+    image: 'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&q=80&w=600&h=750',
   },
   {
     id: 6,

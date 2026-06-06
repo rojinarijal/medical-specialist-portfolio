@@ -36,7 +36,7 @@ const Contact = () => {
 
         <SectionHeader
           subtitle="Get in Touch"
-          title="Contact & Location"
+          title={<>Contact <span className="italic font-serif font-light">&amp;</span> Location</>}
           description="Reach out to us for appointments, inquiries, or emergencies. We are here to help you on your health journey."
         />
 

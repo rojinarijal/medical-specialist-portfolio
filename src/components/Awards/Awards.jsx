@@ -107,10 +107,10 @@ const Awards = () => {
   };
 
   return (
-    <section id="awards" className="section-padding bg-dark-bg text-white relative overflow-hidden" ref={containerRef}>
+    <section id="awards" className="section-padding bg-white dark:bg-dark-bg text-gray-900 dark:text-white relative overflow-hidden" ref={containerRef}>
       
       {/* Premium dark background effects */}
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-10 mix-blend-overlay"></div>
+      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-10 dark:opacity-10 mix-blend-overlay"></div>
       <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/10 to-transparent blur-3xl"></div>
       <div className="absolute bottom-0 left-0 w-1/2 h-1/2 bg-gradient-to-tr from-accent/10 to-transparent blur-3xl"></div>
 
@@ -118,9 +118,8 @@ const Awards = () => {
         
         <SectionHeader
           subtitle="Recognition"
-          title="Awards & Achievements"
+          title={<>Awards <span className="italic font-serif font-light">&amp;</span> Achievements</>}
           description="Recognition earned through years of dedication to medical excellence and patient care."
-          light={true}
         />
 
         {/* Horizontal Scrollable Timeline */}
@@ -129,20 +128,20 @@ const Awards = () => {
           {/* Scroll Buttons (Desktop) */}
           <button 
             onClick={() => scroll('left')}
-            className="hidden md:flex absolute -left-5 top-1/2 -translate-y-1/2 w-12 h-12 bg-dark-card/80 backdrop-blur-md rounded-full items-center justify-center text-white shadow-xl hover:bg-primary border border-white/10 transition-colors z-20"
+            className="hidden md:flex absolute -left-5 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-full items-center justify-center text-gray-800 dark:text-white shadow-xl hover:bg-primary hover:text-white dark:hover:bg-primary border border-gray-200 dark:border-white/10 transition-colors z-20"
           >
             <FiChevronLeft size={24} />
           </button>
           
           <button 
             onClick={() => scroll('right')}
-            className="hidden md:flex absolute -right-5 top-1/2 -translate-y-1/2 w-12 h-12 bg-dark-card/80 backdrop-blur-md rounded-full items-center justify-center text-white shadow-xl hover:bg-primary border border-white/10 transition-colors z-20"
+            className="hidden md:flex absolute -right-5 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/80 dark:bg-dark-card/80 backdrop-blur-md rounded-full items-center justify-center text-gray-800 dark:text-white shadow-xl hover:bg-primary hover:text-white dark:hover:bg-primary border border-gray-200 dark:border-white/10 transition-colors z-20"
           >
             <FiChevronRight size={24} />
           </button>
 
           {/* Timeline Line */}
-          <div className="absolute top-[4.5rem] left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-white/20 to-transparent z-0"></div>
+          <div className="absolute top-[4.5rem] left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-gray-300 dark:via-white/20 to-transparent z-0"></div>
 
           {/* Scroll Container */}
           <div 
@@ -160,25 +159,25 @@ const Awards = () => {
               >
                 {/* Timeline Node */}
                 <div className="flex flex-col items-center mb-8 relative z-10">
-                  <span className="text-sm font-bold text-gray-400 mb-3 tracking-wider">{award.year}</span>
-                  <div className={`w-6 h-6 rounded-full bg-dark-bg border-4 border-white/20 group-hover:border-primary transition-colors flex items-center justify-center`}>
+                  <span className="text-sm font-bold text-gray-500 dark:text-gray-400 mb-3 tracking-wider">{award.year}</span>
+                  <div className={`w-6 h-6 rounded-full bg-white dark:bg-dark-bg border-4 border-gray-300 dark:border-white/20 group-hover:border-primary transition-colors flex items-center justify-center`}>
                     <div className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></div>
                   </div>
                 </div>
 
                 {/* Card */}
-                <div className="bg-dark-card/50 backdrop-blur-sm border border-white/10 p-6 rounded-2xl hover:border-white/20 hover:bg-dark-surface transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-2xl relative overflow-hidden h-[220px] flex flex-col shimmer">
+                <div className="bg-gray-50/80 dark:bg-dark-card/50 backdrop-blur-sm border border-gray-200 dark:border-white/10 p-6 rounded-2xl hover:border-gray-300 dark:hover:border-white/20 hover:bg-white dark:hover:bg-dark-surface transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-2xl relative overflow-hidden h-[220px] flex flex-col shimmer">
                   {/* Hover gradient glow */}
                   <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl ${getColors(award.type).split(' ')[0]} ${getColors(award.type).split(' ')[1]} opacity-0 group-hover:opacity-20 blur-2xl transition-opacity duration-500 rounded-full`}></div>
                   
-                  <div className={`w-12 h-12 rounded-xl bg-dark-bg border border-white/10 flex items-center justify-center text-xl mb-5 shadow-lg ${getColors(award.type).split(' ')[2]}`}>
+                  <div className={`w-12 h-12 rounded-xl bg-white dark:bg-dark-bg border border-gray-100 dark:border-white/10 flex items-center justify-center text-xl mb-5 shadow-lg ${getColors(award.type).split(' ')[2]}`}>
                     {getIcon(award.type)}
                   </div>
                   
-                  <h3 className="text-lg font-bold text-white mb-2 line-clamp-2 font-display group-hover:text-primary-300 transition-colors">
+                  <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2 line-clamp-2 font-display group-hover:text-primary transition-colors">
                     {award.title}
                   </h3>
-                  <p className="text-sm text-gray-400 line-clamp-2 mt-auto">{award.institution}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400 line-clamp-2 mt-auto">{award.institution}</p>
                 </div>
               </motion.div>
             ))}

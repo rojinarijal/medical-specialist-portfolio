@@ -81,7 +81,7 @@ const Hero = () => {
               <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold text-gray-900 dark:text-white leading-[1.1] mb-4">
                 Advanced
                 <br />
-                <span className="gradient-text">Brain & Spine</span>
+                <span className="gradient-text">Brain <span className="italic font-serif font-light">&amp;</span> Spine</span>
                 <br />
                 Care You Trust.
               </h1>
@@ -178,11 +178,10 @@ const Hero = () => {
               
               {/* Main Image */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-primary/10">
-                <img
-                  src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&q=80&w=1000&h=1200"
+                <img loading="lazy"
+                  src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=1000&h=1200"
                   alt="Dr. Anisha Koirala - Lead Neurosurgeon"
                   className="w-full h-auto object-cover aspect-[4/5] object-top"
-                  loading="eager"
                 />
                 {/* Gradient Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
